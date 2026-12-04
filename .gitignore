@@ -1,0 +1,17 @@
+# Этот репозиторий — описание продукта.
+# Файлы приложения, ключ подписи и исходные коды сюда не загружаются намеренно.
+*.apk
+*.aab
+*.apk.gz
+*.keystore
+*.jks
+*.keystore.jks
+local.properties
+app/
+build/
+.gradle/
+*.kt
+*.gradle.kts
+AndroidManifest.xml
+Thumbs.db
+desktop.ini
